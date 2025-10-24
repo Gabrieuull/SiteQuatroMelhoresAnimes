@@ -1,0 +1,112 @@
+body{
+    background-color: rgb(173, 192, 192);
+}
+h1{
+    color: rgb(45, 66, 136);
+    font-size: 20px;
+} 
+h1.titulo{
+    font-size: 100px;
+    text-align: left;
+    color: rgb(95, 21, 21);
+}  
+h1.subtitulo{
+    font-size: 70px;
+    text-align: left;
+    color: rgb(63, 63, 63);
+} 
+
+img{
+    border: solid; color: #111010;
+    border-radius: 70px;-
+}
+
+img.um{
+    
+    width: 300px;
+    height: 200px;
+}
+img.dois{
+    width: 300px;
+    height: 200px;
+}
+img.tres{
+    width: 300px;
+    height: 200px;
+
+}
+img.quatro{
+    width: 300px;
+    height: 200px;
+}
+
+.caixa{
+    border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    background-color: rgb(88, 82, 82);
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+}
+.caixaDois{
+    border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    background-color: rgb(84, 172, 153);
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+}
+.caixaTres{
+    border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    background-color: rgb(68, 128, 70);
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+}
+.caixaQuatro{
+    border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    background-color: rgb(35, 54, 35);
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+
+}
+.tucano{
+    border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    align-items: center; ali
+    background-color: rgb(48, 106, 114);
+    padding: 10px;
+    margin: 10px;
+    
+}
+
+.baleia{
+    border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    align-items: center; ali
+    background-color: rgb(48, 106, 114);
+    padding: 10px;
+    margin: 10px;
+
+}
+
+.Capivara{
+     border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    align-items: center; ali
+    background-color: rgb(48, 106, 114);
+    padding: 10px;
+    margin: 10px;
+}
+
+.furao{
+     border: solid rgb(0, 0, 0);
+    border-radius: 15px;
+    align-items: center; ali
+    background-color: rgb(48, 106, 114);
+    padding: 10px;
+    margin: 10px;
+}

@@ -1,0 +1,45 @@
+body {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000;
+    color: rgb(248, 248, 248);
+    margin: 75px;
+    padding: 0;
+    text-align: center;
+}
+
+.pagina-solo {
+    background-color: rgb(0, 0, 0);
+
+}
+
+.pagina-solo .img-jinwoo {
+    width: 1000px;
+
+}
+
+.pagina-kimetsu {
+    background-color: rgb(0, 0, 0);
+}
+
+.pagina-kimetsu .img-kimetsu {
+    width: 1000px;
+}
+
+
+
+.pagina-dandadan {
+    background-color: rgb(0, 0, 0);
+}
+
+.pagina-dandadan .img-dandadan {
+    width: 1000px;
+}
+
+.pagina-kaiju {
+    background-color: rgb(0, 0, 0);
+}
+
+.pagina-kaiju .img-kaijun8 {
+    width: 1000px;
+}
